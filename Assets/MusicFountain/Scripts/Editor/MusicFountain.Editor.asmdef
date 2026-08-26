@@ -1,0 +1,12 @@
+{
+  "name": "MusicFountain.Editor",
+  "references": [
+    "MusicFountain.Runtime",
+    "Unity.InputSystem",
+    "Unity.TextMeshPro",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}
