@@ -4,13 +4,11 @@
 
 ## 立即运行
 
-场景与引用已生成并加入 Build Settings。唯一缺失的是版权安全的测试音频：
+场景与引用已生成并加入 Build Settings，`SampleSongDefinition` 已绑定 `Assets/MusicFountain/Audio/dirori.mp3`：
 
-1. 把一段 30–45 秒的 `.wav` 或 `.ogg` 放入 `Assets/MusicFountain/Audio/`。
-2. 在 Project 窗口选中 `Assets/MusicFountain/ScriptableObjects/SampleSongDefinition.asset`。
-3. 将音频拖到 Inspector 的 `Audio Clip` 字段。
-4. 保持 `Bpm = 90`、`Song Offset Seconds = 0`，除非音频和示例谱面使用了别的时间约定。
-5. 打开 `Assets/MusicFountain/Scenes/MusicFountainMVP.unity`，进入 Play Mode，点击 `START`。
+1. 保持 `Bpm = 90`、`Song Offset Seconds = 0`，除非后续人工对拍得到更准确的设置。
+2. 打开 `Assets/MusicFountain/Scenes/MusicFountainMVP.unity`，进入 Play Mode，点击 `START`。
+3. 当前 Chart 在第 48 拍结束，因此会播放源音频前约 32 秒并进入 Result；原始 4 分钟 MP3 不会被裁剪。
 
 示例谱面的准确音频段落约定见 `Assets/MusicFountain/Audio/PLACE_TEST_AUDIO_HERE.md`。Response 段应留出玩家演奏空间；Call 段的音频负责真正演奏待记忆旋律。
 

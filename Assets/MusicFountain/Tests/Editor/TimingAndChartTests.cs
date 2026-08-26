@@ -28,6 +28,7 @@ namespace MusicFountain.Tests
             RuntimeChart chart = ChartLoader.Load(json, song);
             Assert.That(chart.Phrases[0].Notes[0].TargetId, Is.EqualTo("any_future_target"));
             Assert.That(chart.Phrases[0].Notes[0].Time, Is.EqualTo(2.5d).Within(0.0001d));
+            Assert.That(chart.EndTime, Is.EqualTo(3d).Within(0.0001d));
             Object.DestroyImmediate(song);
         }
 

@@ -45,7 +45,7 @@
       "callStartBeat": 34,
       "callEndBeat": 38,
       "responseStartBeat": 39,
-      "responseEndBeat": 43,
+      "responseEndBeat": 48,
       "notes": [
         { "beat": 39, "targetId": "low", "action": "tap", "duration": 0 },
         { "beat": 40, "targetId": "high", "action": "tap", "duration": 0 },

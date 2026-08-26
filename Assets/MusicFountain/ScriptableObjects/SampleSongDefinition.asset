@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 360f4ba97cefe2c4ca9c0bf8e03d9225, type: 3}
   m_Name: SampleSongDefinition
   m_EditorClassIdentifier: 
-  audioClip: {fileID: 0}
+  audioClip: {fileID: 8300000, guid: 7796bf8d84c90b9409e7e432692a87eb, type: 3}
   bpm: 90
   songOffsetSeconds: 0
-  songName: Call & Response Test
-  artist: Placeholder
+  songName: dirori
+  artist: Unknown
   tempoChanges: []

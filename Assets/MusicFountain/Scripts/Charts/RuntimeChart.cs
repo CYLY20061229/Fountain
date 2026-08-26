@@ -5,8 +5,16 @@ namespace MusicFountain.Charts
 {
     public sealed class RuntimeChart
     {
-        public RuntimeChart(IReadOnlyList<RuntimePhrase> phrases) => Phrases = phrases;
+        public RuntimeChart(IReadOnlyList<RuntimePhrase> phrases)
+        {
+            Phrases = phrases;
+            EndTime = phrases != null && phrases.Count > 0
+                ? phrases[phrases.Count - 1].ResponseEndTime
+                : double.PositiveInfinity;
+        }
+
         public IReadOnlyList<RuntimePhrase> Phrases { get; }
+        public double EndTime { get; }
     }
 
     public sealed class RuntimePhrase

@@ -76,7 +76,9 @@ namespace MusicFountain.Gameplay
 
             judge.Tick(songTime);
             phrases.Tick(songTime);
-            if (level.Song.AudioClip != null && songTime >= level.Song.AudioClip.length)
+            double audioEndTime = level.Song.AudioClip != null ? level.Song.AudioClip.length : double.PositiveInfinity;
+            double levelEndTime = runtimeChart != null ? runtimeChart.EndTime : audioEndTime;
+            if (songTime >= Math.Min(audioEndTime, levelEndTime))
                 FinishSession();
         }
 
