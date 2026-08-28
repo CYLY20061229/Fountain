@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "phrases": [
+    {
+      "id": "phrase_01",
+      "callStartBeat": 4,
+      "callEndBeat": 8,
+      "responseStartBeat": 9,
+      "responseEndBeat": 13,
+      "notes": [
+        { "beat": 9, "targetId": "low", "action": "tap", "duration": 0 },
+        { "beat": 10, "targetId": "mid", "action": "tap", "duration": 0 },
+        { "beat": 11, "targetId": "high", "action": "tap", "duration": 0 },
+        { "beat": 12, "targetId": "mid", "action": "tap", "duration": 0 }
+      ]
+    },
+    {
+      "id": "phrase_02",
+      "callStartBeat": 14,
+      "callEndBeat": 18,
+      "responseStartBeat": 19,
+      "responseEndBeat": 23,
+      "notes": [
+        { "beat": 19, "targetId": "high", "action": "tap", "duration": 0 },
+        { "beat": 20, "targetId": "mid", "action": "tap", "duration": 0 },
+        { "beat": 21, "targetId": "low", "action": "tap", "duration": 0 },
+        { "beat": 22, "targetId": "low", "action": "tap", "duration": 0 }
+      ]
+    },
+    {
+      "id": "phrase_03",
+      "callStartBeat": 24,
+      "callEndBeat": 28,
+      "responseStartBeat": 29,
+      "responseEndBeat": 33,
+      "notes": [
+        { "beat": 29, "targetId": "mid", "action": "tap", "duration": 0 },
+        { "beat": 30, "targetId": "high", "action": "tap", "duration": 0 },
+        { "beat": 31, "targetId": "mid", "action": "tap", "duration": 0 },
+        { "beat": 32, "targetId": "low", "action": "tap", "duration": 0 }
+      ]
+    },
+    {
+      "id": "final_phrase",
+      "callStartBeat": 34,
+      "callEndBeat": 38,
+      "responseStartBeat": 39,
+      "responseEndBeat": 48,
+      "notes": [
+        { "beat": 39, "targetId": "low", "action": "tap", "duration": 0 },
+        { "beat": 40, "targetId": "high", "action": "tap", "duration": 0 },
+        { "beat": 41, "targetId": "mid", "action": "tap", "duration": 0 },
+        { "beat": 42, "targetId": "high", "action": "tap", "duration": 0 }
+      ]
+    }
+  ]
+}

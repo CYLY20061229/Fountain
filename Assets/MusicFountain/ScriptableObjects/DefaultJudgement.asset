@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3af46b0b4a4cbc0419bb17ceb2b3886c, type: 3}
+  m_Name: DefaultJudgement
+  m_EditorClassIdentifier: 
+  perfectWindowMs: 80
+  goodWindowMs: 160
+  missWindowMs: 160
+  globalInputOffsetMs: 0
+  perfectScore: 100
+  goodScore: 60

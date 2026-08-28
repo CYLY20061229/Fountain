@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbf3be204d8bad1448b410acb72e57f7, type: 3}
+  m_Name: SampleLevelDefinition
+  m_EditorClassIdentifier: 
+  song: {fileID: 11400000, guid: 7c1834f21f0886647b29ac8ca7b9b6b9, type: 2}
+  chartJson: {fileID: 4900000, guid: 960d9ab5093da7e41ba6ba3f2ab0298a, type: 3}
+  fountainLayout: {fileID: 11400000, guid: de566ea41a5f04745b112aab39094541, type: 2}
+  judgement: {fileID: 11400000, guid: 90aa8d91fc7d2e641a31e1b14d8a0288, type: 2}
+  visuals: {fileID: 11400000, guid: 7dfdef47b80e1ee4ab0d251fef06541a, type: 2}

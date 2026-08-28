@@ -1,0 +1,12 @@
+{
+  "name": "MusicFountain.EditorTests",
+  "references": [
+    "MusicFountain.Runtime"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

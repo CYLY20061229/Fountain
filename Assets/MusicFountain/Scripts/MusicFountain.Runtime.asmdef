@@ -1,0 +1,7 @@
+{
+  "name": "MusicFountain.Runtime",
+  "references": [
+    "Unity.InputSystem",
+    "Unity.TextMeshPro"
+  ]
+}
